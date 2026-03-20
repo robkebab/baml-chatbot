@@ -9,6 +9,8 @@
     "lint": "eslint"
   },
   "dependencies": {
+    "@boundaryml/baml": "^0.220.0",
+    "@boundaryml/baml-nextjs-plugin": "^0.1.0",
     "next": "16.2.0",
     "react": "19.2.4",
     "react-dom": "19.2.4"
